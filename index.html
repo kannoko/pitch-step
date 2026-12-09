@@ -99,7 +99,7 @@
     </div>
     <div class="row">
       <button class="b" id="exportLib">ライブラリを書き出す（全曲）</button>
-      <label class="b" style="cursor:pointer">曲データを読み込む<input type="file" id="importLib" accept=".json" class="hidden"></label>
+      <label class="b" style="cursor:pointer">曲データを読み込む<input type="file" id="importLib" class="hidden"></label>
       <button class="b" id="saveJson">この曲だけ書き出す</button>
     </div>
     <p class="note-help">曲データはこの端末のブラウザに自動保存されます。Macとスマホでデータを移すときは「ライブラリを書き出す」→ Googleドライブ → もう一方で「曲データを読み込む」。同じ曲名の曲は上書きされます。</p>
@@ -109,7 +109,7 @@
     <h2>旋律と原曲ボーカルを読み込む</h2>
     <div class="row">
       <label>音符CSV</label>
-      <input type="file" id="csvFile" accept=".csv,.txt">
+      <input type="file" id="csvFile">
       <label>値の単位</label>
       <select id="valUnit"><option value="auto">自動判定</option><option value="hz">Hz</option><option value="midi">MIDI番号</option></select>
     </div>
